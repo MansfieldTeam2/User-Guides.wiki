@@ -31,19 +31,21 @@ SELECT- Retrieves certain records from one or more tables
 
 SQL is followed by unique set of rules and guidelines called Syntax. All the SQL statements start with any of the keywords like SELECT, INSERT, UPDATE, DELETE, ALTER, DROP,  CREATE, USE, SHOW and all the statements end with a semicolon (;). Important point to be noted is that SQL is case insensitive, which means SELECT and select have same meaning in SQL statements, but MySQL makes difference in table names. So if you are working with MySQL, then you need to give table names as they exist in the database.
 
-SQL SELECT Statement:
+# Statements
+
+### SQL SELECT Statement:
 
 SELECT column1, column2....columnN
 
 FROM table_name;
 
-SQL DISTINCT Clause:
+### SQL DISTINCT Clause:
 
 SELECT DISTINCT column1, column2....columnN
 
 FROM table_name;
 
-SQL WHERE Clause:
+### SQL WHERE Clause:
 
 SELECT column1, column2....column
 
@@ -51,7 +53,7 @@ FROM table_name
 
 WHERE CONDITION;
 
-SQL AND/OR Clause:
+### SQL AND/OR Clause:
 
 SELECT column1, column2....columnN
 
@@ -59,7 +61,7 @@ FROM table_name
 
 WHERE CONDITION -1 {AND|OR} CONDITION-2;
 
-SQL IN Clause:
+### SQL IN Clause:
 
 SELECT column1, column2....columnN
 
@@ -67,7 +69,7 @@ FROM table_name
 
 WHERE column_name IN (val-1, val-2,...val-N);
 
-SQL BETWEEN Clause:
+### SQL BETWEEN Clause:
 
 SELECT column1, column2....columnN
 
@@ -75,7 +77,7 @@ FROM table_name
 
 WHERE column_name BETWEEN val-1 AND val-2;
 
-SQL LIKE Clause:
+### SQL LIKE Clause:
 
 SELECT column1, column2....columnN
 
@@ -83,7 +85,7 @@ FROM table_name
 
 WHERE column_name LIKE { PATTERN };
 
-SQL ORDER BY Clause:
+### SQL ORDER BY Clause:
 
 SELECT column1, column2....columnN
 
@@ -93,7 +95,7 @@ WHERE CONDITION
 
 ORDER BY column_name {ASC|DESC};
 
-SQL GROUP BY Clause:
+### SQL GROUP BY Clause:
 
 SELECT SUM (column_name)
 
@@ -103,7 +105,7 @@ WHERE CONDITION
 
 GROUP BY column_name;
 
-SQL COUNT Clause:
+### SQL COUNT Clause:
 
 SELECT COUNT(column_name)
 
@@ -111,7 +113,7 @@ FROM table_name
 
 WHERE CONDITION;
 
-SQL HAVING Clause:
+### SQL HAVING Clause:
 
 SELECT SUM(column_name)
 
@@ -124,7 +126,7 @@ GROUP BY column_name
 HAVING (arithematic function condition);
 
 
-SQL CREATE TABLE Statement:
+### SQL CREATE TABLE Statement:
 
 CREATE TABLE table_name(
 
@@ -143,45 +145,45 @@ PRIMARY KEY(one or more columns )
 );
 
 
-SQL DROP TABLE Statement:
+### SQL DROP TABLE Statement:
 
 DROP TABLE table_name;
 
-SQL CREATE INDEX Statement:
+### SQL CREATE INDEX Statement:
 
 CREATE UNIQUE INDEX index_name
 
 ON table_name ( column1,column2,...columnN);
 
-SQL DROP INDEX Statement:
+### SQL DROP INDEX Statement:
 
 ALTER TABLE table_name
 
 DROP INDEX index_name;
 
-SQL DESC Statement:
+### SQL DESC Statement:
 
 DESC table_name;
 
-SQL TRUNCATE TABLE Statement:
+### SQL TRUNCATE TABLE Statement:
 
 TRUNCATE TABLE table_name;
 
-SQL ALTER TABLE Statement:
+### SQL ALTER TABLE Statement:
 
 ALTER TABLE table_name {ADD|DROP|MODIFY} column_name {data_ype};
 
-SQL ALTER TABLE Statement (Rename):
+### SQL ALTER TABLE Statement (Rename):
 
 ALTER TABLE table_name RENAME TO new_table_name;
 
-SQL INSERT INTO Statement:
+### SQL INSERT INTO Statement:
 
 INSERT INTO table_name( column1, column2....columnN)
 
 VALUES (value1, value2....valueN);
 
-SQL UPDATE Statement:
+### SQL UPDATE Statement:
 
 UPDATE table_name
 
@@ -189,29 +191,29 @@ SET column1 = value1, column2 = value2....columnN = valueN
 
 [ WHERE CONDITION];
 
-SQL DELETE Statement:
+### SQL DELETE Statement:
 
 DELETE FROM table_name
 
 WHERE {CONDITION};
 
-SQL CREATE DATABASE Statement:
+### SQL CREATE DATABASE Statement:
 
 CREATE DATABASE database_name;
 
-SQL DROP DATABASE Statement:
+### SQL DROP DATABASE Statement:
 
 DROP DATABASE database_name;
 
-SQL USE Statement:
+### SQL USE Statement:
 
 USE DATABASE database_name;
 
-SQL COMMIT Statement:
+### SQL COMMIT Statement:
 
 COMMIT;
 
-SQL ROLLBACK Statement:
+### SQL ROLLBACK Statement:
 
 ROLLBACK;
 
