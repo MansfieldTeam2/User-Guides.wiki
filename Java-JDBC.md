@@ -1,4 +1,4 @@
-**# JDBC**
+# **JDBC**
 **Java DataBase Connectivity**
 JDBC is the standard API for connecting java code to a wide range of databases
 
@@ -8,7 +8,7 @@ executing SQL or MySQL queries in the database
 Creating SQL or MySQL statements
 Viewing and modifying the resulting records
 
-**## Pre-Requisite:**
+##** Pre-Requisite:**
 To use JDBC it is recommended that you have a good understanding of core JAVA programming and either SQL or MySQL databases.
 
 ## **Setup:**
@@ -90,32 +90,33 @@ This step is used to close all database resources rather than relying on the JVM
 		stmt.close();
 		conn.close();
 
-**## JDBC Data Types:**
+## **JDBC Data Types:**
 
 
-* **SQL**            **JDBC/Java**              **setXXX**          **updateXXX**
-* VARCHAR        java.lang.String       setString       updateString
-* CHAR           java.lang.String       setString       updateString
-* LONGVARCHAR    java.lang.String       setString       updateString
-* BIT            boolean                setBoolean      updateBoolean
-* NUMERIC        java.math.BigDecimal   setBigDecimal   updateBigDecimal
-* TINYINT        byte                   setByte         updateByte
-* SMALLINT       short                  setShort        updateShort
-* INTEGER        int                    setInt          updateInt
-* BIGINT         long                   setLong         updateLong
-* REAL           float                  setFloat        updateFloat
-* FLOAT          float                  setFloat        updateFloat
-* DOUBLE         double                 setDouble       updateDouble
-* VARBINARY      byte[ ]                setBytes        updateBytes
-* BINARY         byte[ ]                setBytes        updateBytes
-* DATE           java.sql.Date          setDate         updateDate
-* TIME           java.sql.Time          setTime         updateTime
-* TIMESTAMP      java.sql.Timestamp     setTimestamp    updateTimestamp
-* CLOB           java.sql.Clob          setClob         updateClob
-* BLOB           java.sql.Blob          setBlob         updateBlob
-* ARRAY          java.sql.Array         setARRAY        updateARRAY
-* REF            java.sql.Ref           SetRef          updateRef
-* STRUCT***      java.sql.Struct        SetStruct       updateStruct
+ SQL            JDBC/Java              setXXX          updateXXX
+
+ VARCHAR        java.lang.String       setString       updateString
+ CHAR           java.lang.String       setString       updateString
+ LONGVARCHAR    java.lang.String       setString       updateString
+ BIT            boolean                setBoolean      updateBoolean
+ NUMERIC        java.math.BigDecimal   setBigDecimal   updateBigDecimal
+ TINYINT        byte                   setByte         updateByte
+ SMALLINT       short                  setShort        updateShort
+ INTEGER        int                    setInt          updateInt
+ BIGINT         long                   setLong         updateLong
+ REAL           float                  setFloat        updateFloat
+ FLOAT          float                  setFloat        updateFloat
+ DOUBLE         double                 setDouble       updateDouble
+ VARBINARY      byte[ ]                setBytes        updateBytes
+ BINARY         byte[ ]                setBytes        updateBytes
+ DATE           java.sql.Date          setDate         updateDate
+ TIME           java.sql.Time          setTime         updateTime
+ TIMESTAMP      java.sql.Timestamp     setTimestamp    updateTimestamp
+ CLOB           java.sql.Clob          setClob         updateClob
+ BLOB           java.sql.Blob          setBlob         updateBlob
+ ARRAY          java.sql.Array         setARRAY        updateARRAY
+ REF            java.sql.Ref           SetRef          updateRef
+ STRUCT      java.sql.Struct           SetStruct       updateStruct
 
 
 
