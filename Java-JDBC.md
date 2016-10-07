@@ -23,6 +23,7 @@ There are 6 basic steps to creating an application using JDBC.
 
 		import java.sql.*;
 
+
 	This will import the JDBC classes that are needed.
 
 
