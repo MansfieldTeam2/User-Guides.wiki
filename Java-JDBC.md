@@ -8,7 +8,7 @@ executing SQL or MySQL queries in the database
 Creating SQL or MySQL statements
 Viewing and modifying the resulting records
 
-##** Pre-Requisite:**
+## **Pre-Requisite:**
 To use JDBC it is recommended that you have a good understanding of core JAVA programming and either SQL or MySQL databases.
 
 ## **Setup:**
