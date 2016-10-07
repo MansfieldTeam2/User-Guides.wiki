@@ -10,6 +10,20 @@ After logging in, use the Services drop down menu in the top left hand corner of
 ##Step 3- Creating an Instance
 On the EC2 dashboard, click the blue "Launch Instance" button that is located in the middle of the screen. Now we must select an Amazon Machine Image (AMI),which contains the software configuration needed to launch your instance. 
 
+##Step 4- Selecting an AMI
 On the left side of the screen, Select "Community AMIs" and use the search bar to find the newest version of Ubuntu.
 
-To Be Continued....
+##Step 5- Instance Type
+After selecting the Ubuntu AMI, you need to select the instance type. We'll be using the t2.mirco server since it's included with the free account.
+
+##Step 6- Configuring the Instance
+Leave the number of instances at 1 and leave the rest of the settings set to their defaults. 
+
+##Step 7- Storage
+Next, you need to select the amount of storage for the server to have. Free users can use up to 30GB of memory.
+
+##Step 8- Tagging Your Server
+
+To be Continued...
+
+
