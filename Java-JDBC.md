@@ -92,35 +92,33 @@ This step is used to close all database resources rather than relying on the JVM
 
 ## **JDBC Data Types:**
 
-
- SQL            JDBC/Java              setXXX          updateXXX
-
- VARCHAR        java.lang.String       setString       updateString
- CHAR           java.lang.String       setString       updateString
- LONGVARCHAR    java.lang.String       setString       updateString
- BIT            boolean                setBoolean      updateBoolean
- NUMERIC        java.math.BigDecimal   setBigDecimal   updateBigDecimal
- TINYINT        byte                   setByte         updateByte
- SMALLINT       short                  setShort        updateShort
- INTEGER        int                    setInt          updateInt
- BIGINT         long                   setLong         updateLong
- REAL           float                  setFloat        updateFloat
- FLOAT          float                  setFloat        updateFloat
- DOUBLE         double                 setDouble       updateDouble
- VARBINARY      byte[ ]                setBytes        updateBytes
- BINARY         byte[ ]                setBytes        updateBytes
- DATE           java.sql.Date          setDate         updateDate
- TIME           java.sql.Time          setTime         updateTime
- TIMESTAMP      java.sql.Timestamp     setTimestamp    updateTimestamp
- CLOB           java.sql.Clob          setClob         updateClob
- BLOB           java.sql.Blob          setBlob         updateBlob
- ARRAY          java.sql.Array         setARRAY        updateARRAY
- REF            java.sql.Ref           SetRef          updateRef
- STRUCT      java.sql.Struct           SetStruct       updateStruct
-
+|  **SQL**        | **JDBC/Java**     | **setXXX**  | **updateXXX**  |
+| --------------- |:-----------------:| :----------:| :------------: |
+| VARCHAR         | java.lang.String  | setString   | updateString   |
+| CHAR            | java.lang.String  | setString   | updateString   |
+| LONGVARCHAR     | java.lang.String  | setString   | updateString   |
+| BIT         | boolean  | setBoolean   | updateBoolean   |
+| NUMERIC            | java.math.BigDecimal  | setBigDecimal   | updateBigDecimal   |
+| TINYINT    | byte  | setByte   | updateByte   |                              
+| SMALLINT          | short  | setShort   | updateShort   |
+| INTEGER            | int  | setInt   | updateInt   |
+| BIGINT     | long  | setLong   | updateLong   |
+| REAL          | float  | setFloat   |  updateFloat   |
+| FLOAT            | float  | setFloat   | updateFloat   |
+| DOUBLE     | double  | setDouble   | updateDouble   | 
+| VARBINARY         | byte[ ]  | setBytes   | updateBytes  |
+| BINARY            | byte[ ]  | setBytes   | updateBytes   |
+| DATE     | java.sql.Date  | setDate   |  updateDate   |
+| TIME          | java.sql.Time  | setTime  |  updateTime   |
+| TIMESTAMP            | java.sql.Timestamp  | setTimestamp   | updateTimestamp   |
+| CLOB      | java.sql.Clob   | setClob   |updateClob   | 
+| BLOB          | java.sql.Blob   | setBlob   |  updateBlob |
+| ARRAY             | java.sql.Array  | setARRAY   | updateARRAY   |
+| REF     | java.sql.Ref  | SetRef   |  updateRef   | 
+| STRUCT     | java.sql.Struct   | SetStruct    |  updateStruct   |
 
 
-**## JDBC - Batch Processing:**
+## **JDBC - Batch Processing:**
 This allows you to group together related SQL statements into a batch and submit them all together to the database. This improves performance by reducing the amount of communication overhead. Some things to note:
 JDBC drivers are not required to support this feature. You should use theDatabaseMetaData.supportsBatchUpdates() method to determine if the target database supports batch update processing. The method returns true if your JDBC driver supports this feature.
 
@@ -130,7 +128,7 @@ JDBC drivers are not required to support this feature. You should use theDatabas
 
 * Just as you can add statements to a batch for processing, you can remove them with the **clearBatch()** method. This method removes all the statements you added with the **addBatch()** method. However, you cannot selectively choose which statement to remove.
 
-**## JDBC - Streaming Data:**
+## **JDBC - Streaming Data:**
 A PreparedStatement object can use input and output streams to supply parameter data. This allows for placement of entire files into the database columns which are able to hold large values, such as CLOB and BLOB data types. There are a few methods to stream data:
 
 * **setAsciiStream():** This method is used to supply large ASCII values.
