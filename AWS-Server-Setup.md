@@ -10,4 +10,6 @@ After logging in, use the Services drop down menu in the top left hand corner of
 ##Step 3- Creating an Instance
 On the EC2 dashboard, click the blue "Launch Instance" button that is located in the middle of the screen. Now we must select an Amazon Machine Image (AMI),which contains the software configuration needed to launch your instance. 
 
-On the left side of the screen, Select "Community AMIs" to be continued....
+On the left side of the screen, Select "Community AMIs" and use the search bar to find the newest version of Ubuntu.
+
+To Be Continued....
