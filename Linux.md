@@ -4,7 +4,7 @@ Linux was originally an open source operating system modeled on UNIX. Correspond
 ## About Linux
 Linux is currently more secure than any other server. It has a large range of compatibility to many different types of hardware. Since Linux is such a lightweight operating system it will not hinder the memory capacity of a Linux operating system. Being a lightweight operating system allows Linux to operate much faster than any other operating system due to this as well. Subsequently, since Windows has larger software, it's a longer process than products of Linux.
 
-## Linux Commands
+## Starter Linux Commands
 cat [filename]- Display file’s contents to the standard output device
 (usually your monitor).
 
