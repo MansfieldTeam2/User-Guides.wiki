@@ -20,10 +20,18 @@ After selecting the Ubuntu AMI, you need to select the instance type. We'll be u
 Leave the number of instances at 1 and leave the rest of the settings set to their defaults. 
 
 ##Step 7- Storage
-Next, you need to select the amount of storage for the server to have. Free users can use up to 30GB of memory.
+Next, you need to select the amount of storage for the server to have. Free users can use up to 30GB of memory. We generally use 4GB to 8GB for a small server.
 
 ##Step 8- Tagging Your Server
+The tags that are used on our servers are key-value pair, so we set the key to name and the value to the name of our server. EX. Key = name. Value = 20161004 WebServerExample.
 
-To be Continued...
+##Step-9 Creating a Security Group
+A security group is a set of firewall rules for your server.You can either create a new security group for your server or you can choose an existing one.
+
+For creating a new security group, you need to have a HTTP type rule that is set to port 80 and the source is set to anywhere. Also, you must have a an SSH type rule that is set to port 22 and the source must be set to your IP address so you can access your server through PuTTY. 
+
+Here is a photo of a basic security setup that we used for a t2.medium server we set up in class.
+
+To Be Continued....
 
 
