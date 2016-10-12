@@ -96,4 +96,4 @@ After selecting your key, double-click on the session tab to go back to the basi
 Now you are connected to your newly made AWS server!
 
 ##Important!!
-Always make sure to stop your server on the AWS website when you are finished working with it for it will accumulate expenses if left on for long periods of time.
+Always make sure to stop your server on the AWS website when you are finished working with it, for it will accumulate expenses if left on for long periods of time.
