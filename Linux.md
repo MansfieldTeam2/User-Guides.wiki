@@ -24,15 +24,13 @@ cat [filename]- Display file’s contents to the standard output device
 |kill [options] pid| Stop a process. If the process refuses to stop, use kill -9 pid|
 |less [options]| View the contents of a file one page at a time|
 |ln [options] source [destination]| Create a shortcut|
-|locate filename| Search a copy of your filesystem for the specified
-filename|
+|locate filename| Search a copy of your filesystem for the specified filename|
 |lpr [options]| Send a print |
 |ls [options]|List directory |
 |man [command]|Display the help information for the specified command|
 |mkdir [options] directory| Create a new directory|
 |mv [options]source destination| Rename or move file(s) or directories|
-|passwd [name [password]]| Change the password or allow (for the system administrator) to
-change any password|
+|passwd [name [password]]| Change the password or allow (for the system administrator) to change any password|
 |ps [options]| Display a snapshot of the currently running processes|
 |pwd| Display the pathname for the current directory|
 |rm [options] directory| Remove (delete) file(s) and/or directories|
