@@ -38,7 +38,6 @@ change any password|
 |rm [options] directory| Remove (delete) file(s) and/or directories|
 |rmdir [options] directory| Delete empty |
 |ssh [options] user@machine| Remotely log in to another Linux machine, over the network.
-Leave an ssh session by typing |
 |su [options] [user [arguments]]| Switch to another user account|
 |tail [options] [filename]| Display the last n lines of a file (the default is
 10)|
