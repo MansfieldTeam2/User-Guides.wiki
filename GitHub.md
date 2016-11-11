@@ -140,8 +140,7 @@ Outputs metadata and content changes of the specified commit
 A text file named .gitignore suppresses accidental versioning of files and paths matching the specified patterns
 
     *.log
-build/
-temp-*
+build/temp-*
 
 Lists all ignored files in this project
 
