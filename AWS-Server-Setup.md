@@ -1,5 +1,5 @@
 # What is AWS?
-Amazon Web Services (AWS) is a server hosting service where users can create and run servers for Cloud based computing.
+`Amazon Web Services (AWS) is a server hosting service where users can create and run servers for Cloud based computing.`
 
 ##Step 1- Getting Started
 To start things off, you need to create an account at [aws.amazon.com](https://aws.amazon.com/). It is free to create your account, but you will need to enter in your billing address and a credit card to continue.
