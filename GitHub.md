@@ -32,128 +32,130 @@ git config user.email
 
 ## Make Changes
 
-    $ git status
 Lists all new or modified files to be commited
+    $ git status
 
-    $ git add [file]
 Snapshots the file in preparation for versioning
+    $ git add [file]
 
-    $ git reset [file]
 Unstages the file, but preserve its contents
+    $ git reset [file]
 
-    $ git diff
 Shows file differences not yet staged
+    $ git diff
 
-    $ git diff --staged
 Shows file differences between staging and the last file version
+    $ git diff --staged
 
-    $ git commit -m "[descriptive message]"
 Records file snapshots permanently in version history
+    $ git commit -m "[descriptive message]"
+
 
 ## Configure Tooling
 
-    $ git config --global user.name "[name]"
 Sets the name you want atached to your commit transactions
+    $ git config --global user.name "[name]"
 
-    $ git config --global user.email "[email address]"
 Sets the email you want atached to your commit transactions
+    $ git config --global user.email "[email address]"
 
-    $ git config --global color.ui auto
 Enables helpful colorization of command line output
+    $ git config --global color.ui auto
 
 ## Group Changes
 
-    $ git branch
 Lists all local branches in the current repository
+    $ git branch
 
-    $ git branch [branch-name]
 Creates a new branch
+    $ git branch [branch-name]
 
-    $ git checkout [branch-name]
 Switches to the specified branch and updates the working directory
+    $ git checkout [branch-name]
 
-    $ git merge [branch]
 Combines the specified branch’s history into the current branch
+    $ git merge [branch]
 
-    $ git branch -d [branch-name]
 Deletes the specified branch
+    $ git branch -d [branch-name]
 
 ## Create Repositories
 
+Creates a new local repository with the specified name    
     $ git init [project-name]
-Creates a new local repository with the specified name
 
-    $ git clone [url]
 Downloads a project and its entire version history
+    $ git clone [url]
 
 ## Refactor File Names
 
-    $ git rm [file]
 Deletes the file from the working directory and stages the deletion
+    $ git rm [file]
 
-    $ git rm --cached [file]
 Removes the file from version control but preserves the file locally
+    $ git rm --cached [file]
 
-    $ git mv [file-original] [file-renamed]
 Changes the file name and prepares it for commit
+    $ git mv [file-original] [file-renamed]
 
 ## Review History
 
-    $ git log
 Lists version history for the current branch
+    $ git log
 
-    $ git log --follow [file]
 Lists version history for a file, including renames
+    $ git log --follow [file]
 
-    $ git diff [first-branch]...[second-branch]
 Shows content differences between two branches
+    $ git diff [first-branch]...[second-branch]
 
-    $ git show [commit]
 Outputs metadata and content changes of the specified commit
+    $ git show [commit]
 
 ## Suppressing Tracking
 
+A text file named .gitignore suppresses accidental versioning of files and paths matching the specified patterns
     *.log
 build/
 temp-*
-A text file named .gitignore suppresses accidental versioning of files and paths matching the specified patterns
 
-    $ git ls-files --other --ignored --exclude-standard
 Lists all ignored files in this project
+    $ git ls-files --other --ignored --exclude-standard
 
 ## Redo Commits
 
-    $ git reset [commit]
 Undoes all commits afer [commit], preserving changes locally
+    $ git reset [commit]
 
-    $ git reset --hard [commit]
 Discards all history and changes back to the specified commit
+    $ git reset --hard [commit]
 
 ## Save Fragments
 
-    $ git stash
 Temporarily stores all modified tracked files
+    $ git stash
 
-    $ git stash list
 Lists all stashed change sets
+    $ git stash list
 
-    $ git stash pop
 Restores the most recently stashed files
+    $ git stash pop
 
-    $ git stash drop
 Discards the most recently stashed change set
+    $ git stash drop
 
 ## Synchronize Changes
 
-    $ git fetch [bookmark]
 Downloads all history from the repository bookmark
+    $ git fetch [bookmark]
 
-    $ git merge [bookmark]/[branch]
 Combines bookmark’s branch into current local branch
+    $ git merge [bookmark]/[branch]
 
-    $ git push [alias] [branch]
 Uploads all local branch commits to GitHub
+    $ git push [alias] [branch]
 
-    $ git pull
 Downloads bookmark history and incorporates changes
+    $ git pull
+
  
