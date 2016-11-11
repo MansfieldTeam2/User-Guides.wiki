@@ -13,6 +13,26 @@ A Version Control System is when creators of the initial project are making cont
 ## Why Github?
 Like other coding programs Github has a command line tool. Consequently, Github.com is the Hub where developers can save their projects and work with similar people as a result of Version Control Systems.
 
+## D2L git username settings/pair programming guide
+
+When you set up your first git repository on your own computer or dev server we typed (with your name in place of Jane Doe):
+
+git config --global user.name "Jane Doe" git config --global user.email "doej01@mounties.mansfield.edu" But this creates a problem if you are doing pair programming or have different users working on your computer. To handle another worker using your computer temporarily set the user name for the repository they are working on as shown below without the --global option.
+
+git config user.name "Bob Smith" git config user.email "smithb01@mounties.mansfield.edu" And when the original user comes back then set it back to that user:
+
+git config user.name "Jane Doe" git config user.email "doej01@mounties.mansfield.edu"
+
+When pair programming do the following:
+
+git config user.name "Jane Doe and Bob Smith"
+
+To see your local settings type:
+
+git config user.name
+
+git config user.email
+
 ## Make Changes
 
 $ git status
